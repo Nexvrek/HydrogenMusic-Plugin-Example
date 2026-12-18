@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 8,
+  "id": "demo",
+  "displayName": "示例插件",
+  "description": "演示插件接口、沙箱能力与资源接入方式的本地示例",
+  "author": "HydrogenMusic",
+  "version": "1.0.0",
+  "hosts": [
+    "127.0.0.1"
+  ],
+  "capabilities": {
+    "search": true,
+    "playlist": false,
+    "collect": false,
+    "albumArtistDetail": true,
+    "onlineMv": false,
+    "lyric": true,
+    "recommendPublic": true,
+    "recommendPersonal": false,
+    "likeImport": false,
+    "trackDetail": true
+  },
+  "qualities": [
+    "standard",
+    "high"
+  ],
+  "defaultQuality": "standard",
+  "pageSize": 20
+}

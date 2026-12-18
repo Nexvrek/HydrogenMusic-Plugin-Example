@@ -1,0 +1,16 @@
+{
+  "name": "hydrogenmusic-plugin-example",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HydrogenMusic 插件示例仓库：示例插件、本地演示资源服务、打包工具与接口文档",
+  "scripts": {
+    "demo": "node demo-server/server.mjs",
+    "pack": "node tools/pack.mjs",
+    "build": "node tools/pack.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
